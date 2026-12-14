@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3</title>
+</head>
+<body onload="bodyLoad()" style="margin: 30px;">
+    <script>
+        function bodyLoad()
+        {
+            http = new XMLHttpRequest();
+            http.open("GET", "https://jsonplaceholder.typicode.com/users",true);
+            http.send();
+
+            http.onreadystatechange = function()
+            {
+                if(http.readyState === 4)
+                {
+                    details = JSON.parse(http.responseText);
+                    details.map(function(items)
+                    {
+                        document.querySelector("body").innerHTML += `Id : ${items.id} <br> Name : ${items.name} <br><br>`;
+                    });
+                }
+            }
+        }
+    </script>
+</body>
+</html>

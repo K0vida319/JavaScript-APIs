@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <title>Task 2</title>
+</head>
+<body class="m-5 p-5">
+    <button class="btn btn-dark" onclick="getHelpDocument()">Load Help</button>
+    <div class="border border-1 border-black m-5 p-3  w-100" style="text-align: justify;"></div>
+    <script>
+        function getHelpDocument()
+        {
+            http = new XMLHttpRequest();
+            http.open("GET", "help.txt", true);
+            http.send();
+
+
+            http.onreadystatechange = function()
+            {
+                if(http.readyState === 4)
+                {
+                    document.querySelector("div").innerHTML += http.responseText;
+                }
+            }
+
+        }
+    </script>
+</body>
+</html>

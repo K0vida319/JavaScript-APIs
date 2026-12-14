@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <title>Task 4</title>
+</head>
+<body onload="bodyLoad()" class="m-5">
+    <script>
+        function bodyLoad()
+        {
+            http = new XMLHttpRequest();
+            http.open("GET", "textFile.txt", true);
+            http.send();
+
+            http.onreadystatechange = function()
+            {
+                if(http.readyState === 1)
+                    document.querySelector("body").innerHTML += `Current State : 1 <br> class="bi-arrow-down" <br>`;
+                else if(http.readyState === 2)
+                    document.querySelector("body").innerHTML += `Current State : 2 <br>`;
+                else if(http.readyState === 3)
+                    document.querySelector("body").innerHTML += `Current State : 3 <br>`;
+                else if(http.readyState === 4)
+                {
+                    document.querySelector("body").innerHTML += `Current State : 4 <br>`;
+                    document.querySelector("body").innerHTML += http.responseText;
+
+                }
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+NexaDesk Employee Help Center
+
+Welcome to the NexaDesk Help Center. Use this guide to troubleshoot common workspace issues, manage your account settings, and submit support tickets. <br>
+1. Account & Login Assistance
+• Resetting Your Password: Go to the login portal, click Forgot Password, and enter your company email address. A reset link will arrive within 5 minutes.  <br>
+• Updating Profile Details: Navigate to Settings > Profile to update your display name, department, or time zone.  <br>
+• Two-Factor Authentication (2FA): Enable 2FA under Settings > Security using any standard authenticator app to keep your account protected.  <br>
+ <br>
+2. Leave & Attendance Requests <br>
+• Submitting a Leave Request: Open the Leave Portal, select your leave type (Casual, Sick, or Earned), choose your dates, and click Submit. <br>
+• Checking Leave Balance: Your remaining leave days are displayed at the top of the Dashboard tab. <br>
+• Canceling a Request: Pending requests can be canceled directly from the My Requests list before manager approval. <br>
+ <br>
+3. IT & Workspace Support <br>
+• Software Access: To request access to internal tools or repositories, submit a ticket under IT Services > Access Request. <br>
+• Hardware Issues: Report laptop, monitor, or peripheral issues by selecting Hardware Support and attaching a brief description of the problem. <br>
+• Network Connectivity: If you experience VPN timeouts, restart your client and switch to the secondary regional gateway. <br>
+ <br>
+4. Contact Support  <br>
+If your issue is not listed above, reach out to our internal support desk: <br>
+• Help Desk Portal: support.nexadesk-demo.example <br>
+• Support Hours: Monday – Friday, 9:00 AM – 6:00 PM <br>
+• Response Time: Within 4 business hours for standard requests <br>

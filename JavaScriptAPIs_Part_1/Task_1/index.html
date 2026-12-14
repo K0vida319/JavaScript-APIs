@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <title>Task 1</title>
+</head>
+<body class="p-5 m-5">
+    <button class="btn btn-dark" onclick="getEmployeeDetails()">Load Employees</button>
+
+    <div class="m-5 p-3  border border-2 h-100 w-100">
+    </div>
+    <script>
+        function getEmployeeDetails()
+        {
+            let http = new XMLHttpRequest();
+            http.open("GET", "employeeDetails.json", true);
+            http.send();
+
+            http.onreadystatechange = function()
+            {
+                if(http.readyState===4)
+                {
+                    employeeDetails = JSON.parse(http.responseText);
+                    employeeDetails.map(function(items)
+                    {
+                        document.querySelector("div").innerHTML += `Employee Id : ${items.id} <br>`;
+                        document.querySelector("div").innerHTML += `Employee Name : ${items.name} <br>`;
+                        document.querySelector("div").innerHTML += `Employee Department : ${items.department} <br><br>`;
+
+                    });
+                }
+            }
+        }
+
+
+    </script>
+</body>
+</html>

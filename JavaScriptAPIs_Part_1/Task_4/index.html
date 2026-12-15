@@ -8,28 +8,29 @@
     <title>Task 4</title>
 </head>
 <body onload="bodyLoad()" class="m-5">
+    <pre></pre>
     <script>
         function bodyLoad()
         {
             http = new XMLHttpRequest();
             http.open("GET", "textFile.txt", true);
-            http.send();
+           
 
             http.onreadystatechange = function()
             {
                 if(http.readyState === 1)
-                    document.querySelector("body").innerHTML += `Current State : 1 <br> class="bi-arrow-down" <br>`;
+                    document.querySelector("pre").innerHTML += `Current State : ${http.readyState} <br> class="bi-arrow-down" <br>`;
                 else if(http.readyState === 2)
-                    document.querySelector("body").innerHTML += `Current State : 2 <br>`;
+                    document.querySelector("pre").innerHTML += `Current State :  ${http.readyState} <br>`;
                 else if(http.readyState === 3)
-                    document.querySelector("body").innerHTML += `Current State : 3 <br>`;
+                    document.querySelector("pre").innerHTML += `Current State :  ${http.readyState} <br>`;
                 else if(http.readyState === 4)
                 {
-                    document.querySelector("body").innerHTML += `Current State : 4 <br>`;
-                    document.querySelector("body").innerHTML += http.responseText;
-
+                    document.querySelector("pre").innerHTML += `Current State :  ${http.readyState} <br>`;
+                    document.querySelector("pre").innerHTML += http.responseText;
                 }
             }
+             http.send();
         }
     </script>
 </body>

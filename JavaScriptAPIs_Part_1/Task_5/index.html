@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body class="m-5">
+    <div class="m-5">
+        <button class="btn btn-primary me-3 w-25" onclick="getMethod()">GET</button>
+        <button class="btn btn-warning me-3 w-25" onclick="postMethod()">POST</button>
+    </div>
+    <div class="m-5">
+        <button class="btn btn-dark me-3 w-25" onclick="putMethod()">PUT</button>
+        <button class="btn btn-danger me-3 w-25" onclick="deleteMethod()">DELETE</button>
+    </div>
+    <div id="showDetails" class="m-5 border border-1 border-danger p-2 w-50 h-50"></div>
+    <script>
+
+        function getMethod()
+        {
+            http = new XMLHttpRequest();
+            http.open("GET","getMethod.txt"); 
+            http.send();
+            http.onreadystatechange = function()
+            {
+                if(http.readyState === 4)
+                    document.getElementById("showDetails").innerHTML = http.responseText; 
+            }
+        }
+
+        function postMethod()
+        {
+            http = new XMLHttpRequest();
+            http.open("GET","postMethod.txt"); 
+            http.send();
+            http.onreadystatechange = function()
+            {
+                if(http.readyState === 4)
+                    document.getElementById("showDetails"). innerHTML = http.responseText; 
+            }
+        }
+
+        function putMethod()
+        {
+            http = new XMLHttpRequest();
+            http.open("GET","putMethod.txt"); 
+            http.send();
+            http.onreadystatechange = function()
+            {
+                if(http.readyState === 4)
+                    document.getElementById("showDetails"). innerHTML = http.responseText; 
+            }
+        }
+
+        function deleteMethod()
+        {
+            http = new XMLHttpRequest();
+            http.open("GET","deleteMethod.txt"); 
+            http.send();
+            http.onreadystatechange = function()
+            {
+                if(http.readyState === 4)
+                    document.getElementById("showDetails"). innerHTML = http.responseText; 
+            }
+        }
+
+
+    </script>
+
+</body>
+</html>
